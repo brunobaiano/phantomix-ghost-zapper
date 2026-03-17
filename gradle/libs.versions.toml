@@ -1,0 +1,12 @@
+[versions]
+libgdx = "1.13.0"
+java = "25"
+
+[libraries]
+libgdx-core = { module = "com.badlogicgames.gdx:gdx", version.ref = "libgdx" }
+libgdx-desktop-lwjgl3 = { module = "com.badlogicgames.gdx:gdx-backend-lwjgl3", version.ref = "libgdx" }
+libgdx-natives-desktop = { module = "com.badlogicgames.gdx:gdx-platform", version.ref = "libgdx" }
+
+[plugins]
+java-library = { id = "java-library" }
+java = { id = "java" }
